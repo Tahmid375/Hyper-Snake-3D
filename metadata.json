@@ -1,0 +1,6 @@
+{
+  "name": "Hyper Snake 3D — Technical & Gameplay Audit Workbench",
+  "description": "Hyper Snake 3D - A fast-paced 3D snake arcade game",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

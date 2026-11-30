@@ -1,0 +1,45 @@
+<!-- Hyper Snake 3D: Original procedural WebGL/Three.js assets. Compliant with YouTube Playables IP requirements. -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <script src="https://www.youtube.com/game_api/ytgame.js"></script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <title>Hyper Snake 3D - A fast-paced 3D snake arcade game</title>
+    <meta name="description" content="Hyper Snake 3D - A fast-paced 3D snake arcade game" />
+    <meta property="og:title" content="Hyper Snake 3D - A fast-paced 3D snake arcade game" />
+    <meta property="og:description" content="Hyper Snake 3D - A fast-paced 3D snake arcade game" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="agi:tags" content="Colorblind Friendly, Simple Controls, No Quick Reflexes Required (in lower speeds), Keyboard Accessible, High Contrast, Visual Audio Alternatives, Playable Without Audio" />
+    <meta name="agi:wcag-level" content="AA" />
+    <!--
+      YouTube Playables Accessible Games Initiative (AGI) Metadata:
+      {
+        "agiVersion": "1.0",
+        "wcagCompliance": "AA",
+        "tags": [
+          "Colorblind Friendly",
+          "Simple Controls",
+          "No Quick Reflexes Required (in lower speeds)",
+          "Keyboard Accessible",
+          "High Contrast",
+          "Playable Without Audio"
+        ],
+        "features": {
+          "distinct3DPowerupShapes": true,
+          "fullKeyboardMenuAndGameplay": true,
+          "singleFingerSwipeOrArrowKeys": true,
+          "coyoteTimeTurnGraceWindow": true,
+          "highContrastNeonPalette": true
+        }
+      }
+    -->
+    <script src="./hyper_snake/src/three-core.min.js"></script>
+    <script src="./hyper_snake/src/three-webgl.min.js"></script>
+  </head>
+  <body class="text-slate-100 antialiased overflow-hidden">
+    <div id="root"></div>
+    <script type="module" src="./src/main.tsx"></script>
+  </body>
+</html>
